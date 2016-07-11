@@ -59,9 +59,9 @@ reverse为False或者True；
 operator.itemgetter函数获取的不是值，而是定义了一个函数。
 （5）多级排序
   >>>
-   sorted(list1,
-  key=itemgetter(0,1))
-[('david',90),('lily',95),('mary',90),('sara',80)]
+   sorted(list1,key=itemgetter(0,1))
+
+  [('david',90),('lily',95),('mary',90),('sara',80)]
 3.argsort函数
 argsort函数返回的是数组值从小到大的索引值
 Examples
@@ -70,6 +70,7 @@ One dimensional array:一维数组
 
 >>> x = np.array([3, 1, 2])
 >>> np.argsort(x)
+
   array([1, 2, 0])
 
 Two-dimensional array:二维数组
