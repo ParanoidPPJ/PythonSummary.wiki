@@ -43,13 +43,13 @@ reverse为False或者True；
 	[('sara', 80), ('mary', 90), ('lily', 95), ('david', 90)]
 
 （4）用operator.itemgetter函数排序
->>> from operator import itemgetter
->>> sorted(list1, key=itemgetter(1))
-[('sara', 80), ('david', 90), ('mary', 90), ('lily', 95)]
->>> sorted(list1, key=itemgetter(0))
-[('david', 90), ('lily', 95), ('mary', 90), ('sara', 80)]
+      >>> from operator import itemgetter
+      >>> sorted(list1, key=itemgetter(1))
+            [('sara', 80), ('david', 90), ('mary', 90), ('lily', 95)
+      >>> sorted(list1, key=itemgetter(0))
+            [('david', 90), ('lily', 95), ('mary', 90), ('sara', 80)]
 
-介绍operator.itemgetter函数
+    介绍operator.itemgetter函数
 		>>> import operator
 		>>> a = [1,2,3]
 		>>> b = operator.itemgetter(0)
@@ -58,17 +58,10 @@ reverse为False或者True；
 
 operator.itemgetter函数获取的不是值，而是定义了一个函数。
 （5）多级排序
->>>
- sorted(list1,
- key=itemgetter(0,1))
-[('david',
-90),
-('lily',
-95),
-('mary',
-90),
-('sara',
-80)]
+  >>>
+   sorted(list1,
+  key=itemgetter(0,1))
+[('david',90),('lily',95),('mary',90),('sara',80)]
 3.argsort函数
 argsort函数返回的是数组值从小到大的索引值
 Examples
@@ -77,22 +70,18 @@ One dimensional array:一维数组
 
 >>> x = np.array([3, 1, 2])
 >>> np.argsort(x)
-array([1, 2, 0])
+  array([1, 2, 0])
 
 Two-dimensional array:二维数组
 
 >>> x = np.array([[0, 3], [2, 2]])
 >>> x
-array([[0, 3],
-[2, 2]])
-
+  array([[0, 3],[2, 2]])
 >>> np.argsort(x, axis=0) #按列排序
-array([[0, 1],
-[1, 0]])
+array([[0, 1],[1, 0]])
 
 >>> np.argsort(x, axis=1) #按行排序
-array([[0, 1],
-[0, 1]])
+array([[0, 1],[0, 1]])
 #######################################
 例1：
 >>> x = np.array([3, 1, 2])
